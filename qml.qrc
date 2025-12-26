@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Ui/RightScreen/RightScreen.qml</file>
+        <file>Ui/BottomBar/BottomBar.qml</file>
+        <file>Ui/LeftScreen/LeftScreen.qml</file>
+        <file>Ui/Image/Voiture.png</file>
+        <file>Ui/Image/telephone.png</file>
+        <file>Ui/Image/messages.png</file>
+        <file>Ui/Image/settings.png</file>
+        <file>Ui/Image/musique.png</file>
+        <file>Ui/Image/calendrier.png</file>
+        <file>Ui/Image/radio.png</file>
+        <file>Ui/Image/fermer.png</file>
+        <file>Ui/Image/ouvert.png</file>
+    </qresource>
+</RCC>
